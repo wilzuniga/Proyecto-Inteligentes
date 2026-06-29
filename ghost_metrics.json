@@ -1,0 +1,25 @@
+[
+    {
+        "tiempo_juego_segundos": 37.0,
+        "total_pasos_frames": 1661,
+        "pacman_muertes_totales": 2,
+        "fantasmas_comidos_totales": 6,
+        "capturas_por_fantasma": {
+            "Blinky (Rojo/Directo)": 0,
+            "Pinky (Rosa/Prediccion)": 1,
+            "Inky (Cyan/Emboscada)": 1,
+            "Clyde (Naranja/Q-Learning)": 0
+        },
+        "fantasmas_comidos_detalle": {
+            "Blinky (Rojo/Directo)": 2,
+            "Pinky (Rosa/Prediccion)": 1,
+            "Inky (Cyan/Emboscada)": 1,
+            "Clyde (Naranja/Q-Learning)": 2
+        },
+        "niveles_completados": 0,
+        "partidas_jugadas": 1,
+        "puntaje_promedio": 3110.0,
+        "puntaje_maximo": 3110,
+        "fantasma_mas_eficiente": "Pinky (Rosa/Prediccion)"
+    }
+]

@@ -1,0 +1,5 @@
+numpy
+pygame
+pygame-menu
+gymnasium
+matplotlib
